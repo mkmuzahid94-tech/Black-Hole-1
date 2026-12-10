@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Subtle outer gravitational halo -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M60,12 A48,48 0 1,0 60,108 A48,48 0 1,0 60,12 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#3369A9FF" />
+    <!-- Event horizon core -->
+    <path
+        android:fillColor="#090B0F"
+        android:pathData="M60,30 A30,30 0 1,0 60,90 A30,30 0 1,0 60,30 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#69A9FF" />
+    <!-- Accretion orbital ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M14,68 C24,52 96,44 106,52 C112,58 94,74 62,78 C30,82 8,76 14,68 Z"
+        android:strokeWidth="2.4"
+        android:strokeColor="#F4F6FA" />
+</vector>

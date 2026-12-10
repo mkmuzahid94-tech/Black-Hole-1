@@ -1,0 +1,6 @@
+{
+  "name": "My Black Hole",
+  "description": "Personal digital universe for cloud storage over direct Telegram MTProto, encrypted Keystore vault, media gallery, and automated backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

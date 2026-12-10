@@ -1,0 +1,27 @@
+# Built application files
+build/
+app/build/
+*.ap_
+*.aab
+
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+
+# Local configuration & developer secrets (never commit to public repositories)
+.env
+*.env
+!.env.example
+local.properties
+
+# Keystores & signing secrets
+my-upload-key.jks
+*.jks
+*.keystore
+!debug.keystore
+
+# IDE & diagnostic dumps
+.idea/
+*.iml
+*.hprof
+.DS_Store
